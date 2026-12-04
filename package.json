@@ -1,0 +1,16 @@
+{
+  "name": "ecowise",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EcoWise — Small Actions. A Greener Tomorrow. AI-powered sustainability web application.",
+  "scripts": {
+    "install:all": "npm install && npm --prefix client install && npm --prefix server install",
+    "dev": "concurrently -n CLIENT,SERVER -c green,cyan \"npm --prefix client run dev\" \"npm --prefix server run dev\"",
+    "dev:client": "npm --prefix client run dev",
+    "dev:server": "npm --prefix server run dev",
+    "build": "npm --prefix client run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
